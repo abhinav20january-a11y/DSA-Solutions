@@ -8,7 +8,7 @@ A structured, automatically verified record of data-structures and algorithms pr
 
 | Solutions | Topics | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: | ---: |
-| 159 | 14 | 69 | 83 | 7 |
+| 173 | 14 | 77 | 89 | 7 |
 
 ## Quality automation
 
@@ -102,11 +102,13 @@ Every push verifies the folder structure and performs a C++20 syntax compilation
 - [Merge Two Sorted Lists](./linked-lists/0021-merge-two-sorted-lists/) — Linked Lists · Easy
 - [Middle of the Linked List](./linked-lists/0876-middle-of-the-linked-list/) — Linked Lists · Easy
 - [Odd Even Linked List](./linked-lists/odd-even-linked-list/) — Linked Lists · Medium
+- [Remove Duplicates from Sorted List](./linked-lists/0083-remove-duplicates-from-sorted-list/) — Linked Lists · Easy
 - [Remove Linked List Elements](./linked-lists/0203-remove-linked-list-elements/) — Linked Lists · Easy
 - [Remove Nodes From Linked List](./linked-lists/2487-remove-nodes-from-linked-list/) — Linked Lists · Medium
 - [Remove Nth Node From End of List](./linked-lists/0019-remove-nth-node-from-end-of-list/) — Linked Lists · Medium
 - [Reverse Linked List](./linked-lists/0206-reverse-linked-list/) — Linked Lists · Easy
 - [Reverse Linked List II](./linked-lists/reverse-linked-list-ii/) — Linked Lists · Medium
+- [Rotate List](./linked-lists/0061-rotate-list/) — Linked Lists · Medium
 - [Arranging Coins](./math-geometry/0441-arranging-coins/) — Math & Geometry · Easy
 - [Maximum Product of Three Numbers](./math-geometry/0628-maximum-product-of-three-numbers/) — Math & Geometry · Easy
 - [Maximum Product of Two Digits](./math-geometry/3536-maximum-product-of-two-digits/) — Math & Geometry · Easy
@@ -159,13 +161,25 @@ Every push verifies the folder structure and performs a C++20 syntax compilation
 - [Binary Tree Level Order Traversal](./trees-binary-trees-bst/0102-binary-tree-level-order-traversal/) — Trees (Binary Trees, BST) · Medium
 - [Binary Tree Postorder Traversal](./trees-binary-trees-bst/0145-binary-tree-postorder-traversal/) — Trees (Binary Trees, BST) · Easy
 - [Binary Tree Preorder Traversal](./trees-binary-trees-bst/0144-binary-tree-preorder-traversal/) — Trees (Binary Trees, BST) · Easy
+- [Construct Binary Tree from Preorder and Postorder Traversal](./trees-binary-trees-bst/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) — Trees (Binary Trees, BST) · Medium
+- [Count Complete Tree Nodes](./trees-binary-trees-bst/0222-count-complete-tree-nodes/) — Trees (Binary Trees, BST) · Medium
 - [Diameter of Binary Tree](./trees-binary-trees-bst/0543-diameter-of-binary-tree/) — Trees (Binary Trees, BST) · Easy
+- [Invert Binary Tree](./trees-binary-trees-bst/0226-invert-binary-tree/) — Trees (Binary Trees, BST) · Easy
+- [Kth Smallest Element in a BST](./trees-binary-trees-bst/0230-kth-smallest-element-in-a-bst/) — Trees (Binary Trees, BST) · Medium
 - [Maximum Depth of Binary Tree](./trees-binary-trees-bst/0104-maximum-depth-of-binary-tree/) — Trees (Binary Trees, BST) · Easy
+- [Merge Two Binary Trees](./trees-binary-trees-bst/0617-merge-two-binary-trees/) — Trees (Binary Trees, BST) · Easy
 - [Number of Substrings Containing All Three Characters](./trees-binary-trees-bst/1358-number-of-substrings-containing-all-three-characters/) — Trees (Binary Trees, BST) · Medium
+- [Path Sum](./trees-binary-trees-bst/0112-path-sum/) — Trees (Binary Trees, BST) · Easy
+- [Path Sum II](./trees-binary-trees-bst/0113-path-sum-ii/) — Trees (Binary Trees, BST) · Medium
 - [Preorder Traversal](./trees-binary-trees-bst/preorder-traversal/) — Trees (Binary Trees, BST) · Easy
+- [Range Sum of BST](./trees-binary-trees-bst/0938-range-sum-of-bst/) — Trees (Binary Trees, BST) · Easy
 - [Same Tree](./trees-binary-trees-bst/0100-same-tree/) — Trees (Binary Trees, BST) · Easy
+- [Search in a Binary Search Tree](./trees-binary-trees-bst/0700-search-in-a-binary-search-tree/) — Trees (Binary Trees, BST) · Easy
 - [Sum of Beauty of All Substrings](./trees-binary-trees-bst/1781-sum-of-beauty-of-all-substrings/) — Trees (Binary Trees, BST) · Medium
+- [Sum of Left Leaves](./trees-binary-trees-bst/0404-sum-of-left-leaves/) — Trees (Binary Trees, BST) · Easy
 - [Symmetric Tree](./trees-binary-trees-bst/0101-symmetric-tree/) — Trees (Binary Trees, BST) · Easy
+- [Univalued Binary Tree](./trees-binary-trees-bst/0965-univalued-binary-tree/) — Trees (Binary Trees, BST) · Easy
+- [Validate Binary Search Tree](./trees-binary-trees-bst/0098-validate-binary-search-tree/) — Trees (Binary Trees, BST) · Medium
 - [3Sum](./two-pointers/0015-3sum/) — Two Pointers · Medium
 - [4Sum](./two-pointers/0018-4sum/) — Two Pointers · Medium
 - [Is Subsequence](./two-pointers/0392-is-subsequence/) — Two Pointers · Easy

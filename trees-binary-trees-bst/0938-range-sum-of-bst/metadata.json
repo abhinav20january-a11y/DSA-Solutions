@@ -1,0 +1,11 @@
+{
+  "completedAt": "2026-12-02T16:05:15.000Z",
+  "complexity": null,
+  "difficulty": "Easy",
+  "id": "e82c70a8-64c8-45f9-93fb-e4cdb5efade3",
+  "patterns": [],
+  "pinned": false,
+  "source": "https://leetcode.com/problems/range-sum-of-bst/",
+  "syncedBy": "AlgoFlow",
+  "topic": "Trees (Binary Trees, BST)"
+}

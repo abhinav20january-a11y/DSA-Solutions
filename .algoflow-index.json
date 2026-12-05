@@ -1378,5 +1378,131 @@
     "path": "trees-binary-trees-bst/0100-same-tree/README.md",
     "hasCode": false,
     "pinned": false
+  },
+  "90c70ab8-1153-4620-871b-e338f51286b8": {
+    "name": "Rotate List",
+    "topic": "Linked Lists",
+    "difficulty": "Medium",
+    "folder": "linked-lists/0061-rotate-list",
+    "path": "linked-lists/0061-rotate-list/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "188ede1d-9b4b-430d-9996-73f70c74cb41": {
+    "name": "Remove Duplicates from Sorted List",
+    "topic": "Linked Lists",
+    "difficulty": "Easy",
+    "folder": "linked-lists/0083-remove-duplicates-from-sorted-list",
+    "path": "linked-lists/0083-remove-duplicates-from-sorted-list/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "afde1d8b-cb9e-4bcc-9de7-4531cbe93121": {
+    "name": "Construct Binary Tree from Preorder and Postorder Traversal",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Medium",
+    "folder": "trees-binary-trees-bst/0889-construct-binary-tree-from-preorder-and-postorder-traversal",
+    "path": "trees-binary-trees-bst/0889-construct-binary-tree-from-preorder-and-postorder-traversal/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "1db7b6c7-1368-41a4-aabb-689447fbc02c": {
+    "name": "Sum of Left Leaves",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Easy",
+    "folder": "trees-binary-trees-bst/0404-sum-of-left-leaves",
+    "path": "trees-binary-trees-bst/0404-sum-of-left-leaves/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "ac96994d-7c1a-4c70-9fbe-30b85239d5ee": {
+    "name": "Validate Binary Search Tree",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Medium",
+    "folder": "trees-binary-trees-bst/0098-validate-binary-search-tree",
+    "path": "trees-binary-trees-bst/0098-validate-binary-search-tree/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "4c8b45be-288b-4e81-90b1-865902cf2773": {
+    "name": "Path Sum II",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Medium",
+    "folder": "trees-binary-trees-bst/0113-path-sum-ii",
+    "path": "trees-binary-trees-bst/0113-path-sum-ii/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "e82c70a8-64c8-45f9-93fb-e4cdb5efade3": {
+    "name": "Range Sum of BST",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Easy",
+    "folder": "trees-binary-trees-bst/0938-range-sum-of-bst",
+    "path": "trees-binary-trees-bst/0938-range-sum-of-bst/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "384d9655-1f45-4616-9066-bc86c546a556": {
+    "name": "Path Sum",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Easy",
+    "folder": "trees-binary-trees-bst/0112-path-sum",
+    "path": "trees-binary-trees-bst/0112-path-sum/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "7c976795-24a0-4d3c-b752-d84ae7cfa74d": {
+    "name": "Kth Smallest Element in a BST",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Medium",
+    "folder": "trees-binary-trees-bst/0230-kth-smallest-element-in-a-bst",
+    "path": "trees-binary-trees-bst/0230-kth-smallest-element-in-a-bst/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "54c4187e-c0a7-4dec-9a2c-d51eaefd49e4": {
+    "name": "Search in a Binary Search Tree",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Easy",
+    "folder": "trees-binary-trees-bst/0700-search-in-a-binary-search-tree",
+    "path": "trees-binary-trees-bst/0700-search-in-a-binary-search-tree/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "3e9f7b12-3f7d-4085-837f-6ccccbdb3d71": {
+    "name": "Count Complete Tree Nodes",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Medium",
+    "folder": "trees-binary-trees-bst/0222-count-complete-tree-nodes",
+    "path": "trees-binary-trees-bst/0222-count-complete-tree-nodes/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "e42adab6-dbcf-4048-b63d-43d1d3bc7fe2": {
+    "name": "Invert Binary Tree",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Easy",
+    "folder": "trees-binary-trees-bst/0226-invert-binary-tree",
+    "path": "trees-binary-trees-bst/0226-invert-binary-tree/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "4308aa10-d1e5-46be-83e1-2fdfb78e797f": {
+    "name": "Univalued Binary Tree",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Easy",
+    "folder": "trees-binary-trees-bst/0965-univalued-binary-tree",
+    "path": "trees-binary-trees-bst/0965-univalued-binary-tree/README.md",
+    "hasCode": false,
+    "pinned": false
+  },
+  "465eff0f-0486-4850-8136-1819f46ad31d": {
+    "name": "Merge Two Binary Trees",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Easy",
+    "folder": "trees-binary-trees-bst/0617-merge-two-binary-trees",
+    "path": "trees-binary-trees-bst/0617-merge-two-binary-trees/README.md",
+    "hasCode": false,
+    "pinned": false
   }
 }
