@@ -8,7 +8,7 @@ A structured, automatically verified record of data-structures and algorithms pr
 
 | Solutions | Topics | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: | ---: |
-| 175 | 14 | 77 | 91 | 7 |
+| 176 | 14 | 77 | 92 | 7 |
 
 ## Quality automation
 
@@ -168,6 +168,7 @@ Every push verifies the folder structure and performs a C++20 syntax compilation
 - [Diameter of Binary Tree](./trees-binary-trees-bst/0543-diameter-of-binary-tree/) — Trees (Binary Trees, BST) · Easy
 - [Invert Binary Tree](./trees-binary-trees-bst/0226-invert-binary-tree/) — Trees (Binary Trees, BST) · Easy
 - [Kth Smallest Element in a BST](./trees-binary-trees-bst/0230-kth-smallest-element-in-a-bst/) — Trees (Binary Trees, BST) · Medium
+- [Lowest Common Ancestor of a Binary Tree](./trees-binary-trees-bst/0236-lowest-common-ancestor-of-a-binary-tree/) — Trees (Binary Trees, BST) · Medium
 - [Maximum Depth of Binary Tree](./trees-binary-trees-bst/0104-maximum-depth-of-binary-tree/) — Trees (Binary Trees, BST) · Easy
 - [Merge Two Binary Trees](./trees-binary-trees-bst/0617-merge-two-binary-trees/) — Trees (Binary Trees, BST) · Easy
 - [Number of Substrings Containing All Three Characters](./trees-binary-trees-bst/1358-number-of-substrings-containing-all-three-characters/) — Trees (Binary Trees, BST) · Medium

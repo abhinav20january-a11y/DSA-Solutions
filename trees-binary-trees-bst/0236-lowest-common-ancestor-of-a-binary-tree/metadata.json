@@ -1,0 +1,11 @@
+{
+  "completedAt": "2026-12-06T17:40:40.000Z",
+  "complexity": null,
+  "difficulty": "Medium",
+  "id": "2e9f7958-2aec-498b-a3db-f0719c567d7c",
+  "patterns": [],
+  "pinned": false,
+  "source": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+  "syncedBy": "AlgoFlow",
+  "topic": "Trees (Binary Trees, BST)"
+}

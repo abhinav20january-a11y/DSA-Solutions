@@ -1522,5 +1522,14 @@
     "path": "trees-binary-trees-bst/0199-binary-tree-right-side-view/README.md",
     "hasCode": false,
     "pinned": false
+  },
+  "2e9f7958-2aec-498b-a3db-f0719c567d7c": {
+    "name": "Lowest Common Ancestor of a Binary Tree",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Medium",
+    "folder": "trees-binary-trees-bst/0236-lowest-common-ancestor-of-a-binary-tree",
+    "path": "trees-binary-trees-bst/0236-lowest-common-ancestor-of-a-binary-tree/README.md",
+    "hasCode": false,
+    "pinned": false
   }
 }
