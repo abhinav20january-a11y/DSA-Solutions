@@ -1,0 +1,11 @@
+{
+  "completedAt": "2026-12-06T16:22:07.000Z",
+  "complexity": null,
+  "difficulty": "Medium",
+  "id": "ee9dd85d-2709-4da2-bd18-7ab18f4b4bfe",
+  "patterns": [],
+  "pinned": false,
+  "source": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+  "syncedBy": "AlgoFlow",
+  "topic": "Trees (Binary Trees, BST)"
+}

@@ -1504,5 +1504,14 @@
     "path": "trees-binary-trees-bst/0617-merge-two-binary-trees/README.md",
     "hasCode": false,
     "pinned": false
+  },
+  "ee9dd85d-2709-4da2-bd18-7ab18f4b4bfe": {
+    "name": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Medium",
+    "folder": "trees-binary-trees-bst/0105-construct-binary-tree-from-preorder-and-inorder-traversal",
+    "path": "trees-binary-trees-bst/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md",
+    "hasCode": false,
+    "pinned": false
   }
 }
