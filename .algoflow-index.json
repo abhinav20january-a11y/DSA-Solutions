@@ -1513,5 +1513,14 @@
     "path": "trees-binary-trees-bst/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md",
     "hasCode": false,
     "pinned": false
+  },
+  "496f2879-61dc-4f6a-a423-ef0f3dc39c21": {
+    "name": "Binary Tree Right Side View",
+    "topic": "Trees (Binary Trees, BST)",
+    "difficulty": "Medium",
+    "folder": "trees-binary-trees-bst/0199-binary-tree-right-side-view",
+    "path": "trees-binary-trees-bst/0199-binary-tree-right-side-view/README.md",
+    "hasCode": false,
+    "pinned": false
   }
 }
