@@ -8,7 +8,7 @@ A structured, automatically verified record of data-structures and algorithms pr
 
 | Solutions | Topics | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: | ---: |
-| 177 | 14 | 78 | 92 | 7 |
+| 178 | 14 | 78 | 93 | 7 |
 
 ## Quality automation
 
@@ -165,6 +165,7 @@ Every push verifies the folder structure and performs a C++20 syntax compilation
 - [Binary Tree Right Side View](./trees-binary-trees-bst/0199-binary-tree-right-side-view/) — Trees (Binary Trees, BST) · Medium
 - [Construct Binary Tree from Preorder and Inorder Traversal](./trees-binary-trees-bst/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) — Trees (Binary Trees, BST) · Medium
 - [Construct Binary Tree from Preorder and Postorder Traversal](./trees-binary-trees-bst/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) — Trees (Binary Trees, BST) · Medium
+- [contruct trees from preorder an dinorder](./trees-binary-trees-bst/contruct-trees-from-preorder-an-dinorder/) — Trees (Binary Trees, BST) · Medium
 - [Count Complete Tree Nodes](./trees-binary-trees-bst/0222-count-complete-tree-nodes/) — Trees (Binary Trees, BST) · Medium
 - [Diameter of Binary Tree](./trees-binary-trees-bst/0543-diameter-of-binary-tree/) — Trees (Binary Trees, BST) · Easy
 - [Invert Binary Tree](./trees-binary-trees-bst/0226-invert-binary-tree/) — Trees (Binary Trees, BST) · Easy
