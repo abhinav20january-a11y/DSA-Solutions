@@ -8,7 +8,7 @@ A structured, automatically verified record of data-structures and algorithms pr
 
 | Solutions | Topics | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: | ---: |
-| 176 | 14 | 77 | 92 | 7 |
+| 177 | 14 | 78 | 92 | 7 |
 
 ## Quality automation
 
@@ -102,6 +102,7 @@ Every push verifies the folder structure and performs a C++20 syntax compilation
 - [Merge Two Sorted Lists](./linked-lists/0021-merge-two-sorted-lists/) — Linked Lists · Easy
 - [Middle of the Linked List](./linked-lists/0876-middle-of-the-linked-list/) — Linked Lists · Easy
 - [Odd Even Linked List](./linked-lists/odd-even-linked-list/) — Linked Lists · Medium
+- [Palindrome Linked List](./linked-lists/0234-palindrome-linked-list/) — Linked Lists · Easy
 - [Remove Duplicates from Sorted List](./linked-lists/0083-remove-duplicates-from-sorted-list/) — Linked Lists · Easy
 - [Remove Linked List Elements](./linked-lists/0203-remove-linked-list-elements/) — Linked Lists · Easy
 - [Remove Nodes From Linked List](./linked-lists/2487-remove-nodes-from-linked-list/) — Linked Lists · Medium

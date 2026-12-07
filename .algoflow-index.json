@@ -1531,5 +1531,14 @@
     "path": "trees-binary-trees-bst/0236-lowest-common-ancestor-of-a-binary-tree/README.md",
     "hasCode": false,
     "pinned": false
+  },
+  "d28dd019-775a-4ae8-94fa-6c9559baa616": {
+    "name": "Palindrome Linked List",
+    "topic": "Linked Lists",
+    "difficulty": "Easy",
+    "folder": "linked-lists/0234-palindrome-linked-list",
+    "path": "linked-lists/0234-palindrome-linked-list/README.md",
+    "hasCode": false,
+    "pinned": false
   }
 }
