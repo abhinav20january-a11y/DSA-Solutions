@@ -2,7 +2,7 @@
 
 - **Topic:** Trees (Binary Trees, BST)
 - **Difficulty:** Easy
-- **Patterns:** Tree, Binary Search Tree, Binary Tree
+- **Patterns:** Not classified
 - **Status:** Completed
 - **Problem:** [Open original](https://leetcode.com/problems/search-in-a-binary-search-tree/)
 - **Completed:** 2026-12-02T14:53:18.000Z

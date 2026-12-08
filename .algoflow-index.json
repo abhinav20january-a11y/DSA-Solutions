@@ -1549,5 +1549,14 @@
     "path": "trees-binary-trees-bst/contruct-trees-from-preorder-an-dinorder/solution.cpp",
     "hasCode": true,
     "pinned": false
+  },
+  "b1a20701-9224-4a82-9456-405bd45368d4": {
+    "name": "House Robber",
+    "topic": "Dynamic Programming",
+    "difficulty": "Medium",
+    "folder": "dynamic-programming/0198-house-robber",
+    "path": "dynamic-programming/0198-house-robber/README.md",
+    "hasCode": false,
+    "pinned": false
   }
 }

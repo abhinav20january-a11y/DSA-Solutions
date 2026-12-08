@@ -8,7 +8,7 @@ A structured, automatically verified record of data-structures and algorithms pr
 
 | Solutions | Topics | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: | ---: |
-| 178 | 14 | 78 | 93 | 7 |
+| 179 | 14 | 78 | 94 | 7 |
 
 ## Quality automation
 
@@ -78,6 +78,7 @@ Every push verifies the folder structure and performs a C++20 syntax compilation
 - [Flipping an Image](./bit-manipulation/0832-flipping-an-image/) — Bit Manipulation · Easy
 - [Number of Unique XOR Triplets I](./bit-manipulation/3513-number-of-unique-xor-triplets-i/) — Bit Manipulation · Medium
 - [Number of Unique XOR Triplets II](./bit-manipulation/3514-number-of-unique-xor-triplets-ii/) — Bit Manipulation · Medium
+- [House Robber](./dynamic-programming/0198-house-robber/) — Dynamic Programming · Medium
 - [Split Array Largest Sum](./dynamic-programming/0410-split-array-largest-sum/) — Dynamic Programming · Hard
 - [hello](./graphs/hello/) — Graphs · Medium
 - [Jump Game](./greedy-algorithms/0055-jump-game/) — Greedy Algorithms · Medium
