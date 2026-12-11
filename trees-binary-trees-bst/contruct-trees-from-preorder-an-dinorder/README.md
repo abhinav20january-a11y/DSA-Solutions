@@ -3,7 +3,7 @@
 - **Topic:** Trees (Binary Trees, BST)
 - **Difficulty:** Medium
 - **Patterns:** Not classified
-- **Status:** In Progress
+- **Status:** Todo
 - **Completed:** Not recorded
 - **Solution capture:** Saved
 
