@@ -3,7 +3,7 @@
 - **Topic:** Arrays
 - **Difficulty:** Medium
 - **Patterns:** Not classified
-- **Status:** Completed
+- **Status:** Needs Review
 - **Problem:** [Open original](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/)
 - **Completed:** 2026-10-04T11:20:40.000Z
 - **Solution capture:** Saved
