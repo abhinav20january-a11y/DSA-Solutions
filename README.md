@@ -8,7 +8,7 @@ A structured, automatically verified record of data-structures and algorithms pr
 
 | Solutions | Topics | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: | ---: |
-| 179 | 14 | 78 | 94 | 7 |
+| 190 | 15 | 16 | 172 | 2 |
 
 ## Quality automation
 
@@ -17,181 +17,192 @@ Every push verifies the folder structure and performs a C++20 syntax compilation
 ## Solutions
 
 - [3 sum](./arrays/3-sum/) — Arrays · Medium
+- [4Sum](./arrays/4sum/) — Arrays · Medium
 - [Aggressive Cows](./arrays/aggressive-cows/) — Arrays · Medium
-- [Best Time to Buy and Sell Stock II](./arrays/0122-best-time-to-buy-and-sell-stock-ii/) — Arrays · Medium
-- [Binary Search](./arrays/0704-binary-search/) — Arrays · Easy
-- [Capacity To Ship Packages Within D Days](./arrays/1011-capacity-to-ship-packages-within-d-days/) — Arrays · Medium
-- [Car Pooling](./arrays/1094-car-pooling/) — Arrays · Medium
+- [Arranging Coins](./arrays/arranging-coins/) — Arrays · Medium
+- [Assign Cookies](./arrays/assign-cookies/) — Arrays · Medium
+- [Asteroid Collision](./arrays/asteroid-collision/) — Arrays · Medium
+- [Baseball Game](./arrays/baseball-game/) — Arrays · Medium
+- [Best Time to Buy and Sell Stock II](./arrays/best-time-to-buy-and-sell-stock-ii/) — Arrays · Medium
+- [Binary Search](./arrays/binary-search/) — Arrays · Medium
+- [Capacity To Ship Packages Within D Days](./arrays/capacity-to-ship-packages-within-d-days/) — Arrays · Medium
+- [Car Pooling](./arrays/car-pooling/) — Arrays · Medium
 - [Celebrity Problem](./arrays/celebrity-problem/) — Arrays · Medium
-- [Contains Duplicate](./arrays/0217-contains-duplicate/) — Arrays · Easy
-- [Convert 1D Array Into 2D Array](./arrays/2022-convert-1d-array-into-2d-array/) — Arrays · Easy
-- [Corporate Flight Bookings](./arrays/1109-corporate-flight-bookings/) — Arrays · Medium
+- [Concatenation of Array](./arrays/concatenation-of-array/) — Arrays · Medium
+- [Contains Duplicate](./arrays/contains-duplicate/) — Arrays · Medium
+- [Contiguous Array](./arrays/contiguous-array/) — Arrays · Medium
+- [Convert 1D Array Into 2D Array](./arrays/convert-1d-array-into-2d-array/) — Arrays · Medium
+- [Corporate Flight Bookings](./arrays/corporate-flight-bookings/) — Arrays · Medium
 - [Count 1's in binary array](./arrays/count-1-s-in-binary-array/) — Arrays · Easy
-- [Count Islands With Total Value Divisible by K](./arrays/3619-count-islands-with-total-value-divisible-by-k/) — Arrays · Medium
-- [Count Values With Equally Spaced Occurrences I](./arrays/4048-count-values-with-equally-spaced-occurrences-i/) — Arrays · Easy
-- [Count Values With Equally Spaced Occurrences II](./arrays/4049-count-values-with-equally-spaced-occurrences-ii/) — Arrays · Medium
+- [Count Islands With Total Value Divisible by K](./arrays/count-islands-with-total-value-divisible-by-k/) — Arrays · Medium
+- [Count Values With Equally Spaced Occurrences I](./arrays/count-values-with-equally-spaced-occurrences-i/) — Arrays · Medium
+- [Count Values With Equally Spaced Occurrences II](./arrays/count-values-with-equally-spaced-occurrences-ii/) — Arrays · Medium
 - [DSA Problem](./arrays/dsa-problem/) — Arrays · Medium
 - [factorail of a number](./arrays/factorail-of-a-number/) — Arrays · Easy
-- [Find First and Last Position of Element in Sorted Array](./arrays/0034-find-first-and-last-position-of-element-in-sorted-array/) — Arrays · Medium
-- [Find Minimum in Rotated Sorted Array](./arrays/0153-find-minimum-in-rotated-sorted-array/) — Arrays · Medium
-- [Find Missing Elements](./arrays/find-missing-elements/) — Arrays · Easy
-- [Find Peak Element](./arrays/0162-find-peak-element/) — Arrays · Medium
-- [Find Pivot Index](./arrays/0724-find-pivot-index/) — Arrays · Easy
-- [Find the Highest Altitude](./arrays/1732-find-the-highest-altitude/) — Arrays · Easy
-- [Find the Middle Index in Array](./arrays/1991-find-the-middle-index-in-array/) — Arrays · Easy
-- [Find the Smallest Divisor Given a Threshold](./arrays/1283-find-the-smallest-divisor-given-a-threshold/) — Arrays · Medium
-- [First Bad Version](./arrays/0278-first-bad-version/) — Arrays · Easy
-- [Guess Number Higher or Lower](./arrays/0374-guess-number-higher-or-lower/) — Arrays · Easy
-- [H-Index](./arrays/0274-h-index/) — Arrays · Medium
-- [Insert Delete GetRandom O(1)](./arrays/0380-insert-delete-getrandom-o-1/) — Arrays · Medium
-- [Koko Eating Bananas](./arrays/0875-koko-eating-bananas/) — Arrays · Medium
+- [Find First and Last Position of Element in Sorted Array](./arrays/find-first-and-last-position-of-element-in-sorted-array/) — Arrays · Medium
+- [Find Minimum in Rotated Sorted Array](./arrays/find-minimum-in-rotated-sorted-array/) — Arrays · Medium
+- [Find Missing Elements](./arrays/find-missing-elements/) — Arrays · Medium
+- [Find Numbers with Even Number of Digits](./arrays/find-numbers-with-even-number-of-digits/) — Arrays · Medium
+- [Find Peak Element](./arrays/find-peak-element/) — Arrays · Medium
+- [Find Pivot Index](./arrays/find-pivot-index/) — Arrays · Medium
+- [Find the Highest Altitude](./arrays/find-the-highest-altitude/) — Arrays · Medium
+- [Find the Middle Index in Array](./arrays/find-the-middle-index-in-array/) — Arrays · Medium
+- [Find the Smallest Divisor Given a Threshold](./arrays/find-the-smallest-divisor-given-a-threshold/) — Arrays · Medium
+- [First Bad Version](./arrays/first-bad-version/) — Arrays · Medium
+- [Flipping an Image](./arrays/flipping-an-image/) — Arrays · Medium
+- [Fruit Into Baskets](./arrays/fruit-into-baskets/) — Arrays · Medium
+- [Guess Number Higher or Lower](./arrays/guess-number-higher-or-lower/) — Arrays · Medium
+- [H-Index](./arrays/h-index/) — Arrays · Medium
+- [Insert Delete GetRandom O(1)](./arrays/insert-delete-getrandom-o-1/) — Arrays · Medium
+- [Koko Eating Bananas](./arrays/koko-eating-bananas/) — Arrays · Medium
+- [Lemonade Change](./arrays/lemonade-change/) — Arrays · Medium
 - [Longest Subarray with Sum K](./arrays/longest-subarray-with-sum-k/) — Arrays · Medium
-- [Majority Element](./arrays/0169-majority-element/) — Arrays · Easy
-- [Matrix Diagonal Sum](./arrays/1572-matrix-diagonal-sum/) — Arrays · Easy
-- [Merge Sorted Array](./arrays/0088-merge-sorted-array/) — Arrays · Easy
-- [Minimum Number of Days to Make m Bouquets](./arrays/1482-minimum-number-of-days-to-make-m-bouquets/) — Arrays · Medium
-- [Minimum Value to Get Positive Step by Step Sum](./arrays/1413-minimum-value-to-get-positive-step-by-step-sum/) — Arrays · Easy
-- [Number of Ways to Split Array](./arrays/2270-number-of-ways-to-split-array/) — Arrays · Medium
-- [Peak Index in a Mountain Array](./arrays/0852-peak-index-in-a-mountain-array/) — Arrays · Medium
+- [Magnetic Force Between Two Balls](./arrays/magnetic-force-between-two-balls/) — Arrays · Medium
+- [Majority Element](./arrays/majority-element/) — Arrays · Medium
+- [Matrix Diagonal Sum](./arrays/matrix-diagonal-sum/) — Arrays · Medium
+- [Max Consecutive Ones III](./arrays/max-consecutive-ones-iii/) — Arrays · Medium
+- [Maximum Average Subarray I](./arrays/maximum-average-subarray-i/) — Arrays · Medium
+- [Maximum Points You Can Obtain from Cards](./arrays/maximum-points-you-can-obtain-from-cards/) — Arrays · Medium
+- [Merge Sorted Array](./arrays/merge-sorted-array/) — Arrays · Medium
+- [Minimum Number of Days to Make m Bouquets](./arrays/minimum-number-of-days-to-make-m-bouquets/) — Arrays · Medium
+- [Minimum Value to Get Positive Step by Step Sum](./arrays/minimum-value-to-get-positive-step-by-step-sum/) — Arrays · Medium
+- [Move Zeroes](./arrays/move-zeroes/) — Arrays · Medium
+- [Number of Laser Beams in a Bank](./arrays/number-of-laser-beams-in-a-bank/) — Arrays · Medium
+- [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](./arrays/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) — Arrays · Medium
+- [Number of Ways to Split Array](./arrays/number-of-ways-to-split-array/) — Arrays · Medium
+- [Path Sum II](./arrays/path-sum-ii/) — Arrays · Medium
+- [Peak Index in a Mountain Array](./arrays/peak-index-in-a-mountain-array/) — Arrays · Medium
 - [Previous Smaller Element](./arrays/previous-smaller-element/) — Arrays · Medium
-- [Product of Array Except Self](./arrays/0238-product-of-array-except-self/) — Arrays · Medium
+- [Product of Array Except Self](./arrays/product-of-array-except-self/) — Arrays · Medium
 - [Range Sum Query - Immutable](./arrays/0303-range-sum-query-immutable/) — Arrays · Easy
-- [Remove Duplicates from Sorted Array](./arrays/remove-duplicates-from-sorted-array/) — Arrays · Easy
+- [Rearrange Array Elements by Sign](./arrays/rearrange-array-elements-by-sign/) — Arrays · Medium
+- [Remove Duplicates from Sorted Array](./arrays/remove-duplicates-from-sorted-array/) — Arrays · Medium
 - [Remove Duplicates from Sorted Array II](./arrays/remove-duplicates-from-sorted-array-ii/) — Arrays · Medium
-- [Remove Element](./arrays/0027-remove-element/) — Arrays · Easy
-- [Richest Customer Wealth](./arrays/1672-richest-customer-wealth/) — Arrays · Easy
-- [Rotate Array](./arrays/0189-rotate-array/) — Arrays · Medium
+- [Remove Duplicates from Sorted List](./arrays/remove-duplicates-from-sorted-list/) — Arrays · Medium
+- [Remove Element](./arrays/remove-element/) — Arrays · Medium
+- [Richest Customer Wealth](./arrays/richest-customer-wealth/) — Arrays · Medium
+- [Rotate Array](./arrays/rotate-array/) — Arrays · Medium
 - [Running Sum of 1d Array](./arrays/1480-running-sum-of-1d-array/) — Arrays · Easy
-- [Search a 2D Matrix](./arrays/0074-search-a-2d-matrix/) — Arrays · Medium
-- [Search a 2D Matrix II](./arrays/0240-search-a-2d-matrix-ii/) — Arrays · Medium
-- [Search in Rotated Sorted Array](./arrays/0033-search-in-rotated-sorted-array/) — Arrays · Medium
-- [Search in Rotated Sorted Array II](./arrays/0081-search-in-rotated-sorted-array-ii/) — Arrays · Medium
+- [Search a 2D Matrix](./arrays/search-a-2d-matrix/) — Arrays · Medium
+- [Search a 2D Matrix II](./arrays/search-a-2d-matrix-ii/) — Arrays · Medium
+- [Search in Rotated Sorted Array](./arrays/search-in-rotated-sorted-array/) — Arrays · Medium
+- [Search in Rotated Sorted Array II](./arrays/search-in-rotated-sorted-array-ii/) — Arrays · Medium
+- [Smallest Palindromic Rearrangement II](./arrays/smallest-palindromic-rearrangement-ii/) — Arrays · Medium
+- [Sort Colors](./arrays/sort-colors/) — Arrays · Medium
 - [Sort List](./arrays/sort-list/) — Arrays · Medium
+- [Split Array Largest Sum](./arrays/split-array-largest-sum/) — Arrays · Medium
+- [Squares of a Sorted Array](./arrays/squares-of-a-sorted-array/) — Arrays · Medium
+- [Subarray Product Less Than K](./arrays/subarray-product-less-than-k/) — Arrays · Medium
+- [Subarray Sum Equals K](./arrays/subarray-sum-equals-k/) — Arrays · Medium
 - [Subarrays with equal 1s and 0s](./arrays/subarrays-with-equal-1s-and-0s/) — Arrays · Medium
-- [Sum of All Odd Length Subarrays](./arrays/1588-sum-of-all-odd-length-subarrays/) — Arrays · Easy
+- [Subarrays with K Different Integers](./arrays/subarrays-with-k-different-integers/) — Arrays · Medium
+- [Sum of All Odd Length Subarrays](./arrays/sum-of-all-odd-length-subarrays/) — Arrays · Medium
+- [Sum of Left Leaves](./arrays/sum-of-left-leaves/) — Arrays · Medium
 - [sum using recursion](./arrays/sum-using-recursion/) — Arrays · Easy
-- [Transpose Matrix](./arrays/0867-transpose-matrix/) — Arrays · Easy
+- [To Lower Case](./arrays/to-lower-case/) — Arrays · Medium
+- [Transpose Matrix](./arrays/transpose-matrix/) — Arrays · Medium
 - [Two Sum](./arrays/two-sum/) — Arrays · Easy
-- [Two Sum](./arrays/0001-two-sum/) — Arrays · Easy
-- [Valid Anagram](./arrays/0242-valid-anagram/) — Arrays · Easy
-- [Valid Sudoku](./arrays/0036-valid-sudoku/) — Arrays · Medium
-- [Flipping an Image](./bit-manipulation/0832-flipping-an-image/) — Bit Manipulation · Easy
+- [Two Sum](./arrays/two-sum/) — Arrays · Medium
+- [Valid Anagram](./arrays/valid-anagram/) — Arrays · Medium
+- [Valid Perfect Square](./arrays/valid-perfect-square/) — Arrays · Medium
+- [Valid Sudoku](./arrays/valid-sudoku/) — Arrays · Medium
+- [Subsets](./backtracking/subsets/) — Backtracking · Medium
 - [Number of Unique XOR Triplets I](./bit-manipulation/3513-number-of-unique-xor-triplets-i/) — Bit Manipulation · Medium
 - [Number of Unique XOR Triplets II](./bit-manipulation/3514-number-of-unique-xor-triplets-ii/) — Bit Manipulation · Medium
-- [House Robber](./dynamic-programming/0198-house-robber/) — Dynamic Programming · Medium
-- [Split Array Largest Sum](./dynamic-programming/0410-split-array-largest-sum/) — Dynamic Programming · Hard
+- [Climbing Stairs](./dynamic-programming/climbing-stairs/) — Dynamic Programming · Medium
+- [House Robber](./dynamic-programming/house-robber/) — Dynamic Programming · Medium
 - [hello](./graphs/hello/) — Graphs · Medium
-- [Jump Game](./greedy-algorithms/0055-jump-game/) — Greedy Algorithms · Medium
-- [Jump Game II](./greedy-algorithms/0045-jump-game-ii/) — Greedy Algorithms · Medium
-- [Lemonade Change](./greedy-algorithms/0860-lemonade-change/) — Greedy Algorithms · Easy
-- [Maximum Subarray](./greedy-algorithms/0053-maximum-subarray/) — Greedy Algorithms · Medium
+- [Jump Game](./greedy-algorithms/jump-game/) — Greedy Algorithms · Medium
+- [Jump Game II](./greedy-algorithms/jump-game-ii/) — Greedy Algorithms · Medium
+- [Maximum Subarray](./greedy-algorithms/maximum-subarray/) — Greedy Algorithms · Medium
 - [Minimum Number of Pushes to Type Word I](./greedy-algorithms/3014-minimum-number-of-pushes-to-type-word-i/) — Greedy Algorithms · Easy
-- [Contiguous Array](./hash-tables/0525-contiguous-array/) — Hash Tables · Medium
 - [How Many Numbers Are Smaller Than the Current Number](./hash-tables/1365-how-many-numbers-are-smaller-than-the-current-number/) — Hash Tables · Easy
-- [Ransom Note](./hash-tables/0383-ransom-note/) — Hash Tables · Easy
-- [Smallest Palindromic Rearrangement II](./hash-tables/3518-smallest-palindromic-rearrangement-ii/) — Hash Tables · Hard
-- [Subarray Sum Equals K](./hash-tables/0560-subarray-sum-equals-k/) — Hash Tables · Medium
+- [Ransom Note](./hash-tables/ransom-note/) — Hash Tables · Medium
 - [Two Sum](./hash-tables/0001-two-sum/) — Hash Tables · Easy
-- [IPO](./heaps-priority-queues/0502-ipo/) — Heaps / Priority Queues · Hard
-- [Kth Largest Element in an Array](./heaps-priority-queues/0215-kth-largest-element-in-an-array/) — Heaps / Priority Queues · Medium
-- [Add Two Numbers](./linked-lists/0002-add-two-numbers/) — Linked Lists · Medium
+- [IPO](./heaps-priority-queues/ipo/) — Heaps / Priority Queues · Medium
+- [Kth Largest Element in an Array](./heaps-priority-queues/kth-largest-element-in-an-array/) — Heaps / Priority Queues · Medium
+- [Add Two Numbers](./linked-lists/add-two-numbers/) — Linked Lists · Medium
 - [Delete Head of Linked List](./linked-lists/delete-head-of-linked-list/) — Linked Lists · Medium
 - [Delete the Middle Node of a Linked List](./linked-lists/2095-delete-the-middle-node-of-a-linked-list/) — Linked Lists · Medium
 - [Deletion at End of Linked List](./linked-lists/deletion-at-end-of-linked-list/) — Linked Lists · Medium
-- [Intersection of Two Linked Lists](./linked-lists/0160-intersection-of-two-linked-lists/) — Linked Lists · Easy
-- [Linked List Cycle](./linked-lists/linked-list-cycle/) — Linked Lists · Easy
-- [Merge Two Sorted Lists](./linked-lists/0021-merge-two-sorted-lists/) — Linked Lists · Easy
-- [Middle of the Linked List](./linked-lists/0876-middle-of-the-linked-list/) — Linked Lists · Easy
+- [Intersection of Two Linked Lists](./linked-lists/intersection-of-two-linked-lists/) — Linked Lists · Medium
+- [Linked List Cycle](./linked-lists/linked-list-cycle/) — Linked Lists · Medium
+- [Merge Two Sorted Lists](./linked-lists/merge-two-sorted-lists/) — Linked Lists · Medium
+- [Middle of the Linked List](./linked-lists/middle-of-the-linked-list/) — Linked Lists · Medium
 - [Odd Even Linked List](./linked-lists/odd-even-linked-list/) — Linked Lists · Medium
-- [Palindrome Linked List](./linked-lists/0234-palindrome-linked-list/) — Linked Lists · Easy
-- [Remove Duplicates from Sorted List](./linked-lists/0083-remove-duplicates-from-sorted-list/) — Linked Lists · Easy
+- [Palindrome Linked List](./linked-lists/palindrome-linked-list/) — Linked Lists · Medium
 - [Remove Linked List Elements](./linked-lists/0203-remove-linked-list-elements/) — Linked Lists · Easy
-- [Remove Nodes From Linked List](./linked-lists/2487-remove-nodes-from-linked-list/) — Linked Lists · Medium
-- [Remove Nth Node From End of List](./linked-lists/0019-remove-nth-node-from-end-of-list/) — Linked Lists · Medium
-- [Reverse Linked List](./linked-lists/0206-reverse-linked-list/) — Linked Lists · Easy
+- [Remove Nodes From Linked List](./linked-lists/remove-nodes-from-linked-list/) — Linked Lists · Medium
+- [Remove Nth Node From End of List](./linked-lists/remove-nth-node-from-end-of-list/) — Linked Lists · Medium
+- [Reverse Linked List](./linked-lists/reverse-linked-list/) — Linked Lists · Medium
 - [Reverse Linked List II](./linked-lists/reverse-linked-list-ii/) — Linked Lists · Medium
-- [Rotate List](./linked-lists/0061-rotate-list/) — Linked Lists · Medium
-- [Arranging Coins](./math-geometry/0441-arranging-coins/) — Math & Geometry · Easy
+- [Rotate List](./linked-lists/rotate-list/) — Linked Lists · Medium
 - [Maximum Product of Three Numbers](./math-geometry/0628-maximum-product-of-three-numbers/) — Math & Geometry · Easy
 - [Maximum Product of Two Digits](./math-geometry/3536-maximum-product-of-two-digits/) — Math & Geometry · Easy
 - [Palindrome Number](./math-geometry/0009-palindrome-number/) — Math & Geometry · Easy
-- [Rotate Image](./math-geometry/0048-rotate-image/) — Math & Geometry · Medium
-- [Set Matrix Zeroes](./math-geometry/0073-set-matrix-zeroes/) — Math & Geometry · Medium
-- [Spiral Matrix](./math-geometry/0054-spiral-matrix/) — Math & Geometry · Medium
-- [Sqrt(x)](./math-geometry/0069-sqrt-x/) — Math & Geometry · Easy
-- [Best Time to Buy And Sell Stock](./sliding-window/0121-best-time-to-buy-and-sell-stock/) — Sliding Window · Easy
-- [Find All Anagrams in a String](./sliding-window/0438-find-all-anagrams-in-a-string/) — Sliding Window · Medium
-- [Fruit Into Baskets](./sliding-window/0904-fruit-into-baskets/) — Sliding Window · Medium
-- [Longest Repeating Character Replacement](./sliding-window/0424-longest-repeating-character-replacement/) — Sliding Window · Medium
-- [Longest Substring Without Repeating Characters](./sliding-window/0003-longest-substring-without-repeating-characters/) — Sliding Window · Medium
-- [Max Consecutive Ones III](./sliding-window/1004-max-consecutive-ones-iii/) — Sliding Window · Medium
-- [Maximum Average Subarray I](./sliding-window/0643-maximum-average-subarray-i/) — Sliding Window · Easy
-- [Maximum Number of Vowels in a Substring of Given Length](./sliding-window/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) — Sliding Window · Medium
-- [Maximum Points You Can Obtain from Cards](./sliding-window/1423-maximum-points-you-can-obtain-from-cards/) — Sliding Window · Medium
-- [Minimum Size Subarray Sum](./sliding-window/0209-minimum-size-subarray-sum/) — Sliding Window · Medium
-- [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](./sliding-window/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) — Sliding Window · Medium
-- [Permutation in String](./sliding-window/0567-permutation-in-string/) — Sliding Window · Medium
-- [Subarray Product Less Than K](./sliding-window/0713-subarray-product-less-than-k/) — Sliding Window · Medium
-- [Subarrays with K Different Integers](./sliding-window/0992-subarrays-with-k-different-integers/) — Sliding Window · Hard
-- [Asteroid Collision](./stacks-queues/0735-asteroid-collision/) — Stacks & Queues · Medium
-- [Baseball Game](./stacks-queues/0682-baseball-game/) — Stacks & Queues · Easy
-- [Daily Temperatures](./stacks-queues/0739-daily-temperatures/) — Stacks & Queues · Medium
-- [First Unique Character in a String](./stacks-queues/0387-first-unique-character-in-a-string/) — Stacks & Queues · Easy
-- [Implement Queue using Stacks](./stacks-queues/0232-implement-queue-using-stacks/) — Stacks & Queues · Easy
+- [Rotate Image](./math-geometry/rotate-image/) — Math & Geometry · Medium
+- [Set Matrix Zeroes](./math-geometry/set-matrix-zeroes/) — Math & Geometry · Medium
+- [Spiral Matrix](./math-geometry/spiral-matrix/) — Math & Geometry · Medium
+- [Sqrt(x)](./math-geometry/sqrt-x/) — Math & Geometry · Medium
+- [Best Time to Buy and Sell Stock](./sliding-window/best-time-to-buy-and-sell-stock/) — Sliding Window · Medium
+- [Longest Repeating Character Replacement](./sliding-window/longest-repeating-character-replacement/) — Sliding Window · Medium
+- [Longest Substring Without Repeating Characters](./sliding-window/longest-substring-without-repeating-characters/) — Sliding Window · Medium
+- [Minimum Size Subarray Sum](./sliding-window/minimum-size-subarray-sum/) — Sliding Window · Medium
+- [Permutation in String](./sliding-window/permutation-in-string/) — Sliding Window · Medium
+- [Daily Temperatures](./stacks-queues/daily-temperatures/) — Stacks & Queues · Medium
+- [Implement Queue using Stacks](./stacks-queues/implement-queue-using-stacks/) — Stacks & Queues · Medium
 - [Infix to Postfix](./stacks-queues/infix-to-postfix/) — Stacks & Queues · Medium
 - [Maximum Product of Two Elements in an Array](./stacks-queues/1464-maximum-product-of-two-elements-in-an-array/) — Stacks & Queues · Easy
 - [Min Stack](./stacks-queues/0155-min-stack/) — Stacks & Queues · Medium
-- [Next Greater Element I](./stacks-queues/0496-next-greater-element-i/) — Stacks & Queues · Easy
+- [Next Greater Element I](./stacks-queues/next-greater-element-i/) — Stacks & Queues · Medium
 - [Next Greater Element II](./stacks-queues/0503-next-greater-element-ii/) — Stacks & Queues · Medium
 - [Next Smaller Element](./stacks-queues/next-smaller-element/) — Stacks & Queues · Medium
 - [Sum of Subarray Minimums](./stacks-queues/0907-sum-of-subarray-minimums/) — Stacks & Queues · Medium
-- [Decode String](./strings/0394-decode-string/) — Strings · Medium
-- [Find the Index of the First Occurrence in a String](./strings/0028-find-the-index-of-the-first-occurrence-in-a-string/) — Strings · Easy
-- [Integer to Roman](./strings/0012-integer-to-roman/) — Strings · Medium
-- [Length of Last Word](./strings/0058-length-of-last-word/) — Strings · Easy
-- [Longest Common Prefix](./strings/0014-longest-common-prefix/) — Strings · Easy
+- [Valid Parentheses](./stacks-queues/valid-parentheses/) — Stacks & Queues · Medium
+- [Decode String](./strings/decode-string/) — Strings · Medium
+- [Find All Anagrams in a String](./strings/find-all-anagrams-in-a-string/) — Strings · Medium
+- [Find the Index of the First Occurrence in a String](./strings/find-the-index-of-the-first-occurrence-in-a-string/) — Strings · Medium
+- [First Unique Character in a String](./strings/first-unique-character-in-a-string/) — Strings · Medium
+- [Integer to Roman](./strings/integer-to-roman/) — Strings · Medium
+- [Length of Last Word](./strings/length-of-last-word/) — Strings · Medium
+- [Longest Common Prefix](./strings/longest-common-prefix/) — Strings · Medium
 - [Maximize Active Section with Trade I](./strings/maximize-active-section-with-trade-i/) — Strings · Medium
 - [Maximize Active Section with Trade II](./strings/3501-maximize-active-section-with-trade-ii/) — Strings · Hard
-- [Number of Laser Beams in a Bank](./strings/2125-number-of-laser-beams-in-a-bank/) — Strings · Medium
-- [Remove All Adjacent Duplicates In String](./strings/1047-remove-all-adjacent-duplicates-in-string/) — Strings · Easy
-- [Reverse String](./strings/reverse-string/) — Strings · Easy
+- [Remove All Adjacent Duplicates In String](./strings/remove-all-adjacent-duplicates-in-string/) — Strings · Medium
+- [Reverse String](./strings/reverse-string/) — Strings · Medium
 - [Smallest Palindromic Rearrangement I](./strings/3517-smallest-palindromic-rearrangement-i/) — Strings · Medium
-- [Text Justification](./strings/0068-text-justification/) — Strings · Hard
-- [Zigzag Conversion](./strings/0006-zigzag-conversion/) — Strings · Medium
-- [Balanced Binary Tree](./trees-binary-trees-bst/0110-balanced-binary-tree/) — Trees (Binary Trees, BST) · Easy
-- [Binary Tree Inorder Traversal](./trees-binary-trees-bst/binary-tree-inorder-traversal/) — Trees (Binary Trees, BST) · Easy
-- [Binary Tree Level Order Traversal](./trees-binary-trees-bst/0102-binary-tree-level-order-traversal/) — Trees (Binary Trees, BST) · Medium
+- [Text Justification](./strings/text-justification/) — Strings · Medium
+- [Zigzag Conversion](./strings/zigzag-conversion/) — Strings · Medium
+- [Balanced Binary Tree](./trees-binary-trees-bst/balanced-binary-tree/) — Trees (Binary Trees, BST) · Medium
+- [Binary Tree Inorder Traversal](./trees-binary-trees-bst/binary-tree-inorder-traversal/) — Trees (Binary Trees, BST) · Medium
+- [Binary Tree Level Order Traversal](./trees-binary-trees-bst/binary-tree-level-order-traversal/) — Trees (Binary Trees, BST) · Medium
 - [Binary Tree Postorder Traversal](./trees-binary-trees-bst/0145-binary-tree-postorder-traversal/) — Trees (Binary Trees, BST) · Easy
-- [Binary Tree Preorder Traversal](./trees-binary-trees-bst/0144-binary-tree-preorder-traversal/) — Trees (Binary Trees, BST) · Easy
-- [Binary Tree Right Side View](./trees-binary-trees-bst/0199-binary-tree-right-side-view/) — Trees (Binary Trees, BST) · Medium
-- [Construct Binary Tree from Preorder and Inorder Traversal](./trees-binary-trees-bst/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) — Trees (Binary Trees, BST) · Medium
-- [Construct Binary Tree from Preorder and Postorder Traversal](./trees-binary-trees-bst/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) — Trees (Binary Trees, BST) · Medium
+- [Binary Tree Preorder Traversal](./trees-binary-trees-bst/binary-tree-preorder-traversal/) — Trees (Binary Trees, BST) · Medium
+- [Binary Tree Right Side View](./trees-binary-trees-bst/binary-tree-right-side-view/) — Trees (Binary Trees, BST) · Medium
+- [Construct Binary Tree from Preorder and Inorder Traversal](./trees-binary-trees-bst/construct-binary-tree-from-preorder-and-inorder-traversal/) — Trees (Binary Trees, BST) · Medium
+- [Construct Binary Tree from Preorder and Postorder Traversal](./trees-binary-trees-bst/construct-binary-tree-from-preorder-and-postorder-traversal/) — Trees (Binary Trees, BST) · Medium
 - [contruct trees from preorder an dinorder](./trees-binary-trees-bst/contruct-trees-from-preorder-an-dinorder/) — Trees (Binary Trees, BST) · Medium
-- [Count Complete Tree Nodes](./trees-binary-trees-bst/0222-count-complete-tree-nodes/) — Trees (Binary Trees, BST) · Medium
-- [Diameter of Binary Tree](./trees-binary-trees-bst/0543-diameter-of-binary-tree/) — Trees (Binary Trees, BST) · Easy
-- [Invert Binary Tree](./trees-binary-trees-bst/0226-invert-binary-tree/) — Trees (Binary Trees, BST) · Easy
-- [Kth Smallest Element in a BST](./trees-binary-trees-bst/0230-kth-smallest-element-in-a-bst/) — Trees (Binary Trees, BST) · Medium
-- [Lowest Common Ancestor of a Binary Tree](./trees-binary-trees-bst/0236-lowest-common-ancestor-of-a-binary-tree/) — Trees (Binary Trees, BST) · Medium
-- [Maximum Depth of Binary Tree](./trees-binary-trees-bst/0104-maximum-depth-of-binary-tree/) — Trees (Binary Trees, BST) · Easy
-- [Merge Two Binary Trees](./trees-binary-trees-bst/0617-merge-two-binary-trees/) — Trees (Binary Trees, BST) · Easy
-- [Number of Substrings Containing All Three Characters](./trees-binary-trees-bst/1358-number-of-substrings-containing-all-three-characters/) — Trees (Binary Trees, BST) · Medium
-- [Path Sum](./trees-binary-trees-bst/0112-path-sum/) — Trees (Binary Trees, BST) · Easy
-- [Path Sum II](./trees-binary-trees-bst/0113-path-sum-ii/) — Trees (Binary Trees, BST) · Medium
+- [Count Complete Tree Nodes](./trees-binary-trees-bst/count-complete-tree-nodes/) — Trees (Binary Trees, BST) · Medium
+- [Diameter of Binary Tree](./trees-binary-trees-bst/diameter-of-binary-tree/) — Trees (Binary Trees, BST) · Medium
+- [Invert Binary Tree](./trees-binary-trees-bst/invert-binary-tree/) — Trees (Binary Trees, BST) · Medium
+- [Kth Smallest Element in a BST](./trees-binary-trees-bst/kth-smallest-element-in-a-bst/) — Trees (Binary Trees, BST) · Medium
+- [Lowest Common Ancestor of a Binary Tree](./trees-binary-trees-bst/lowest-common-ancestor-of-a-binary-tree/) — Trees (Binary Trees, BST) · Medium
+- [Maximum Depth of Binary Tree](./trees-binary-trees-bst/maximum-depth-of-binary-tree/) — Trees (Binary Trees, BST) · Medium
+- [Maximum Number of Vowels in a Substring of Given Length](./trees-binary-trees-bst/maximum-number-of-vowels-in-a-substring-of-given-length/) — Trees (Binary Trees, BST) · Medium
+- [Merge Two Binary Trees](./trees-binary-trees-bst/merge-two-binary-trees/) — Trees (Binary Trees, BST) · Medium
+- [Number of Substrings Containing All Three Characters](./trees-binary-trees-bst/number-of-substrings-containing-all-three-characters/) — Trees (Binary Trees, BST) · Medium
+- [Path Sum](./trees-binary-trees-bst/path-sum/) — Trees (Binary Trees, BST) · Medium
 - [Preorder Traversal](./trees-binary-trees-bst/preorder-traversal/) — Trees (Binary Trees, BST) · Easy
-- [Range Sum of BST](./trees-binary-trees-bst/0938-range-sum-of-bst/) — Trees (Binary Trees, BST) · Easy
-- [Same Tree](./trees-binary-trees-bst/0100-same-tree/) — Trees (Binary Trees, BST) · Easy
-- [Search in a Binary Search Tree](./trees-binary-trees-bst/0700-search-in-a-binary-search-tree/) — Trees (Binary Trees, BST) · Easy
-- [Sum of Beauty of All Substrings](./trees-binary-trees-bst/1781-sum-of-beauty-of-all-substrings/) — Trees (Binary Trees, BST) · Medium
-- [Sum of Left Leaves](./trees-binary-trees-bst/0404-sum-of-left-leaves/) — Trees (Binary Trees, BST) · Easy
-- [Symmetric Tree](./trees-binary-trees-bst/0101-symmetric-tree/) — Trees (Binary Trees, BST) · Easy
-- [Univalued Binary Tree](./trees-binary-trees-bst/0965-univalued-binary-tree/) — Trees (Binary Trees, BST) · Easy
-- [Validate Binary Search Tree](./trees-binary-trees-bst/0098-validate-binary-search-tree/) — Trees (Binary Trees, BST) · Medium
-- [3Sum](./two-pointers/0015-3sum/) — Two Pointers · Medium
-- [4Sum](./two-pointers/0018-4sum/) — Two Pointers · Medium
-- [Is Subsequence](./two-pointers/0392-is-subsequence/) — Two Pointers · Easy
-- [Move Zeroes](./two-pointers/0283-move-zeroes/) — Two Pointers · Easy
-- [Sort Colors](./two-pointers/0075-sort-colors/) — Two Pointers · Medium
-- [Squares of a Sorted Array](./two-pointers/0977-squares-of-a-sorted-array/) — Two Pointers · Easy
+- [Range Sum of BST](./trees-binary-trees-bst/range-sum-of-bst/) — Trees (Binary Trees, BST) · Medium
+- [Same Tree](./trees-binary-trees-bst/same-tree/) — Trees (Binary Trees, BST) · Medium
+- [Search in a Binary Search Tree](./trees-binary-trees-bst/search-in-a-binary-search-tree/) — Trees (Binary Trees, BST) · Medium
+- [Sum of Beauty of All Substrings](./trees-binary-trees-bst/sum-of-beauty-of-all-substrings/) — Trees (Binary Trees, BST) · Medium
+- [Symmetric Tree](./trees-binary-trees-bst/symmetric-tree/) — Trees (Binary Trees, BST) · Medium
+- [Univalued Binary Tree](./trees-binary-trees-bst/univalued-binary-tree/) — Trees (Binary Trees, BST) · Medium
+- [Validate Binary Search Tree](./trees-binary-trees-bst/validate-binary-search-tree/) — Trees (Binary Trees, BST) · Medium
+- [3Sum](./two-pointers/3sum/) — Two Pointers · Medium
+- [Container With Most Water](./two-pointers/container-with-most-water/) — Two Pointers · Medium
+- [Is Subsequence](./two-pointers/is-subsequence/) — Two Pointers · Medium
 - [Trapping Rain Water](./two-pointers/0042-trapping-rain-water/) — Two Pointers · Hard
-- [Two Sum II - Input Array Is Sorted](./two-pointers/0167-two-sum-ii-input-array-is-sorted/) — Two Pointers · Medium
-- [Valid Palindrome](./two-pointers/valid-palindrome/) — Two Pointers · Easy
+- [Two Sum II - Input Array Is Sorted](./two-pointers/two-sum-ii-input-array-is-sorted/) — Two Pointers · Medium
+- [Valid Palindrome](./two-pointers/valid-palindrome/) — Two Pointers · Medium

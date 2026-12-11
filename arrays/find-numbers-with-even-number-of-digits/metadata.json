@@ -1,0 +1,11 @@
+{
+  "completedAt": "2026-08-15T07:36:47.000Z",
+  "complexity": null,
+  "difficulty": "Medium",
+  "id": "212f2f42-0598-49ae-9b25-769dee8cb0b0",
+  "patterns": [],
+  "pinned": false,
+  "source": "https://leetcode.com/problems/find-numbers-with-even-number-of-digits/",
+  "syncedBy": "AlgoFlow",
+  "topic": "Arrays"
+}

@@ -1,0 +1,11 @@
+{
+  "completedAt": "2026-12-04T18:03:07.000Z",
+  "complexity": null,
+  "difficulty": "Medium",
+  "id": "c3331492-cdd8-4822-812f-1cf60b9e8008",
+  "patterns": [],
+  "pinned": false,
+  "source": "https://leetcode.com/problems/merge-two-sorted-lists/",
+  "syncedBy": "AlgoFlow",
+  "topic": "Linked Lists"
+}

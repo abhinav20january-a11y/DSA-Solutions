@@ -1,12 +1,12 @@
 # Valid Palindrome
 
 - **Topic:** Two Pointers
-- **Difficulty:** Easy
-- **Patterns:** Two Pointers
+- **Difficulty:** Medium
+- **Patterns:** Not classified
 - **Status:** Completed
 - **Problem:** [Open original](https://leetcode.com/problems/valid-palindrome/)
-- **Completed:** 2026-09-12T13:19:25.649Z
-- **Solution capture:** Pending — reopen the accepted submission with the AlgoFlow companion enabled
+- **Completed:** 2026-04-25T17:03:55.000Z
+- **Solution capture:** Saved
 
 ## Approach
 

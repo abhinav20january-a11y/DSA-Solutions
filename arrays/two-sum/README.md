@@ -1,11 +1,12 @@
 # Two Sum
 
 - **Topic:** Arrays
-- **Difficulty:** Easy
+- **Difficulty:** Medium
 - **Patterns:** Not classified
-- **Status:** Needs Review
+- **Status:** Completed
 - **Problem:** [Open original](https://leetcode.com/problems/two-sum/)
-- **Completed:** 2026-07-27T17:38:29.441Z
+- **Completed:** 2026-08-26T17:35:52.000Z
+- **Solution capture:** Saved
 
 ## Approach
 
@@ -13,4 +14,6 @@ Add your explanation in AlgoFlow.
 
 ## Complexity
 
-Document time and space complexity here.
+- **Estimated time:** Not analysed
+- **Estimated auxiliary space:** Not analysed
+- **Confidence:** Not available

@@ -1,0 +1,11 @@
+{
+  "completedAt": "2026-10-05T03:40:39.000Z",
+  "complexity": null,
+  "difficulty": "Medium",
+  "id": "1e10bc8e-fbbe-416b-8408-0bc23b036e21",
+  "patterns": [],
+  "pinned": false,
+  "source": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+  "syncedBy": "AlgoFlow",
+  "topic": "Strings"
+}

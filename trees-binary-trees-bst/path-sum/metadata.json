@@ -1,0 +1,11 @@
+{
+  "completedAt": "2026-12-02T15:45:44.000Z",
+  "complexity": null,
+  "difficulty": "Medium",
+  "id": "384d9655-1f45-4616-9066-bc86c546a556",
+  "patterns": [],
+  "pinned": false,
+  "source": "https://leetcode.com/problems/path-sum/",
+  "syncedBy": "AlgoFlow",
+  "topic": "Trees (Binary Trees, BST)"
+}

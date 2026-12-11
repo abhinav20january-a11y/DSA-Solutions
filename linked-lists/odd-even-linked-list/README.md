@@ -3,9 +3,10 @@
 - **Topic:** Linked Lists
 - **Difficulty:** Medium
 - **Patterns:** Not classified
-- **Status:** Needs Review
+- **Status:** Completed
 - **Problem:** [Open original](https://leetcode.com/problems/odd-even-linked-list/)
-- **Completed:** 2026-08-20T15:44:21.005Z
+- **Completed:** 2026-08-05T14:33:37.000Z
+- **Solution capture:** Saved
 
 ## Approach
 

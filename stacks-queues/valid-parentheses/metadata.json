@@ -1,0 +1,11 @@
+{
+  "completedAt": "2026-08-09T18:05:34.000Z",
+  "complexity": null,
+  "difficulty": "Medium",
+  "id": "e11a27da-dbbb-419d-a6f3-ba3ea129374c",
+  "patterns": [],
+  "pinned": false,
+  "source": "https://leetcode.com/problems/valid-parentheses/",
+  "syncedBy": "AlgoFlow",
+  "topic": "Stacks & Queues"
+}

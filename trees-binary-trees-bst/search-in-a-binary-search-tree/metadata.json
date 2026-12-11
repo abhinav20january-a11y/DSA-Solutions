@@ -1,0 +1,11 @@
+{
+  "completedAt": "2026-12-02T14:53:18.000Z",
+  "complexity": null,
+  "difficulty": "Medium",
+  "id": "54c4187e-c0a7-4dec-9a2c-d51eaefd49e4",
+  "patterns": [],
+  "pinned": false,
+  "source": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+  "syncedBy": "AlgoFlow",
+  "topic": "Trees (Binary Trees, BST)"
+}

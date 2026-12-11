@@ -1,11 +1,12 @@
 # Find Missing Elements
 
 - **Topic:** Arrays
-- **Difficulty:** Easy
+- **Difficulty:** Medium
 - **Patterns:** Not classified
 - **Status:** Completed
 - **Problem:** [Open original](https://leetcode.com/problems/find-missing-elements/)
-- **Completed:** 2026-08-04T18:23:52.278Z
+- **Completed:** 2026-08-04T18:23:58.000Z
+- **Solution capture:** Saved
 
 ## Approach
 

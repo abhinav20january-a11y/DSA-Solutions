@@ -1,0 +1,11 @@
+{
+  "completedAt": "2026-10-24T12:22:23.000Z",
+  "complexity": null,
+  "difficulty": "Medium",
+  "id": "7a407500-1eb6-499d-a539-a7ecd85afe0c",
+  "patterns": [],
+  "pinned": false,
+  "source": "https://leetcode.com/problems/middle-of-the-linked-list/",
+  "syncedBy": "AlgoFlow",
+  "topic": "Linked Lists"
+}

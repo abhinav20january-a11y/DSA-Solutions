@@ -1,0 +1,30 @@
+class Solution {
+public:
+    string convert(string s, int numRows) {
+        // Edge case: if numRows is 1 or greater than/equal to string length, no change is needed
+        if (numRows == 1 || numRows >= s.length()) {
+            return s;
+        }
+
+        vector<string> rows(numRows);
+        int currentRow = 0;
+        bool goingDown = false;
+
+        for (char c : s) {
+            rows[currentRow].push_back(c);
+            // Change direction at the top or bottom row
+            if (currentRow == 0 || currentRow == numRows - 1) {
+                goingDown = !goingDown;
+            }
+            // Move down or up
+            currentRow += goingDown ? 1 : -1;
+        }
+
+        string result = "";
+        for (const string &row : rows) {
+            result += row;
+        }
+
+        return result;
+    }
+};

@@ -1,11 +1,12 @@
 # Reverse String
 
 - **Topic:** Strings
-- **Difficulty:** Easy
+- **Difficulty:** Medium
 - **Patterns:** Not classified
 - **Status:** Completed
 - **Problem:** [Open original](https://leetcode.com/problems/reverse-string/)
-- **Completed:** 2026-08-27T17:51:43.106Z
+- **Completed:** 2026-08-27T17:51:30.000Z
+- **Solution capture:** Saved
 
 ## Approach
 
