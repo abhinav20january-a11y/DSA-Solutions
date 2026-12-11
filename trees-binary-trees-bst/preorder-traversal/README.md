@@ -5,7 +5,8 @@
 - **Patterns:** Not classified
 - **Status:** Completed
 - **Problem:** [Open original](https://www.geeksforgeeks.org/problems/preorder-traversal)
-- **Completed:** 2026-09-12T16:22:57.664Z
+- **Completed:** 2026-12-11T18:01:26.314Z
+- **Solution capture:** Saved
 
 ## Approach
 
