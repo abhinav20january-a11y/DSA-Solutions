@@ -1679,5 +1679,14 @@
     "path": "backtracking/subsets/solution.cpp",
     "hasCode": true,
     "pinned": false
+  },
+  "b7619eed-03ed-4302-a1b7-bb5bda14850e": {
+    "name": "Search Insert Position",
+    "topic": "Arrays",
+    "difficulty": "Medium",
+    "folder": "arrays/search-insert-position",
+    "path": "arrays/search-insert-position/solution.cpp",
+    "hasCode": true,
+    "pinned": false
   }
 }

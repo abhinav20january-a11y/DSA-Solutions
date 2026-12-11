@@ -8,7 +8,7 @@ A structured, automatically verified record of data-structures and algorithms pr
 
 | Solutions | Topics | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: | ---: |
-| 190 | 15 | 16 | 172 | 2 |
+| 191 | 15 | 16 | 173 | 2 |
 
 ## Quality automation
 
@@ -87,6 +87,7 @@ Every push verifies the folder structure and performs a C++20 syntax compilation
 - [Search a 2D Matrix II](./arrays/search-a-2d-matrix-ii/) — Arrays · Medium
 - [Search in Rotated Sorted Array](./arrays/search-in-rotated-sorted-array/) — Arrays · Medium
 - [Search in Rotated Sorted Array II](./arrays/search-in-rotated-sorted-array-ii/) — Arrays · Medium
+- [Search Insert Position](./arrays/search-insert-position/) — Arrays · Medium
 - [Smallest Palindromic Rearrangement II](./arrays/smallest-palindromic-rearrangement-ii/) — Arrays · Medium
 - [Sort Colors](./arrays/sort-colors/) — Arrays · Medium
 - [Sort List](./arrays/sort-list/) — Arrays · Medium
