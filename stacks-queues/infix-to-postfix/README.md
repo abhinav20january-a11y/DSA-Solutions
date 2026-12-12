@@ -5,7 +5,7 @@
 - **Patterns:** Not classified
 - **Status:** Completed
 - **Problem:** [Open original](https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620)
-- **Completed:** 2026-09-13T07:24:29.334Z
+- **Completed:** 2026-12-12T18:15:43.861Z
 - **Solution capture:** Pending — reopen the accepted submission with the AlgoFlow companion enabled
 
 ## Approach
