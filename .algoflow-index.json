@@ -1323,10 +1323,10 @@
   },
   "63c2a60a-6713-4405-bebc-cb8037a5aef9": {
     "name": "Decode String",
-    "topic": "Strings",
+    "topic": "Stacks & Queues",
     "difficulty": "Medium",
-    "folder": "strings/decode-string",
-    "path": "strings/decode-string/solution.cpp",
+    "folder": "stacks-queues/0394-decode-string",
+    "path": "stacks-queues/0394-decode-string/solution.cpp",
     "hasCode": true,
     "pinned": false
   },

@@ -151,6 +151,7 @@ Every push verifies the folder structure and performs a C++20 syntax compilation
 - [Minimum Size Subarray Sum](./sliding-window/minimum-size-subarray-sum/) — Sliding Window · Medium
 - [Permutation in String](./sliding-window/permutation-in-string/) — Sliding Window · Medium
 - [Daily Temperatures](./stacks-queues/daily-temperatures/) — Stacks & Queues · Medium
+- [Decode String](./stacks-queues/0394-decode-string/) — Stacks & Queues · Medium
 - [Implement Queue using Stacks](./stacks-queues/implement-queue-using-stacks/) — Stacks & Queues · Medium
 - [Infix to Postfix](./stacks-queues/infix-to-postfix/) — Stacks & Queues · Medium
 - [Maximum Product of Two Elements in an Array](./stacks-queues/1464-maximum-product-of-two-elements-in-an-array/) — Stacks & Queues · Easy
@@ -160,7 +161,6 @@ Every push verifies the folder structure and performs a C++20 syntax compilation
 - [Next Smaller Element](./stacks-queues/next-smaller-element/) — Stacks & Queues · Medium
 - [Sum of Subarray Minimums](./stacks-queues/0907-sum-of-subarray-minimums/) — Stacks & Queues · Medium
 - [Valid Parentheses](./stacks-queues/valid-parentheses/) — Stacks & Queues · Medium
-- [Decode String](./strings/decode-string/) — Strings · Medium
 - [Find All Anagrams in a String](./strings/find-all-anagrams-in-a-string/) — Strings · Medium
 - [Find the Index of the First Occurrence in a String](./strings/find-the-index-of-the-first-occurrence-in-a-string/) — Strings · Medium
 - [First Unique Character in a String](./strings/first-unique-character-in-a-string/) — Strings · Medium

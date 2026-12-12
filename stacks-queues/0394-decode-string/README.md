@@ -1,9 +1,9 @@
-# Decode String
+# 394. Decode String
 
-- **Topic:** Strings
+- **Topic:** Stacks & Queues
 - **Difficulty:** Medium
 - **Patterns:** Not classified
-- **Status:** Completed
+- **Status:** Todo
 - **Problem:** [Open original](https://leetcode.com/problems/decode-string/)
 - **Completed:** 2026-10-25T14:14:18.000Z
 - **Solution capture:** Saved
